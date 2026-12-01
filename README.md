@@ -19,33 +19,11 @@ The project demonstrates container hardening, network segmentation, secrets mana
 
 ## Architecture
 
-```text
-                    Users
-                      |
-                   HTTP :80
-                      |
-                    NGINX
-                      |
-               Frontend Network
-                      |
-                    Tomcat
-                      |
-               Backend Network
-                 /     |      \
-                /      |       \
-           MariaDB  Memcached  RabbitMQ
-            :3306    :11211     :5672
-```
+The following diagram illustrates the enterprise Docker infrastructure, including network segmentation, application flow, persistent storage, and security controls.
 
-### Services
+![Enterprise Docker Infrastructure Architecture](docs/architecture.jpeg)
 
-| Service | Technology | Role |
-|---|---|---|
-| Reverse Proxy | NGINX | External HTTP entry point |
-| Application | Apache Tomcat 10.1 | Java application server |
-| Database | MariaDB 11 | Persistent relational storage |
-| Cache | Memcached | Application caching |
-| Message Broker | RabbitMQ 3.13 | Messaging |
+See [Detailed Architecture Documentation](docs/architecture.md).
 
 ## Security Implementation
 
