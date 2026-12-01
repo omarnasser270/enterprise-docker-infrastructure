@@ -1,0 +1,7 @@
+.env
+secrets/*
+!secrets/.gitkeep
+desktop.ini
+tomcat/application.war
+
+backups/
