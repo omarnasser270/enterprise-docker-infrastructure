@@ -28,7 +28,8 @@ See [Detailed Architecture Documentation](docs/architecture.md).
 ## Screenshots
 
 ### Application Dashboard
-<!-- TODO: Add docs/screenshots/01-application-home.png -->
+
+![Application Dashboard](docs/screenshots/application-home.png)
 
 ### Application Users
 ![Application Users](docs/screenshots/application-users.png)
