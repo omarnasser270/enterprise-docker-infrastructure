@@ -1,6 +1,18 @@
 # Enterprise Docker Infrastructure
 ### Security, Isolation & Container Hardening
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Docker_Compose-2496ED?logo=docker&logoColor=white" alt="Docker Compose"/>
+  <img src="https://img.shields.io/badge/NGINX-009639?logo=nginx&logoColor=white" alt="NGINX"/>
+  <img src="https://img.shields.io/badge/Apache_Tomcat-F8DC75?logo=apachetomcat&logoColor=black" alt="Apache Tomcat"/>
+  <img src="https://img.shields.io/badge/MariaDB-003545?logo=mariadb&logoColor=white" alt="MariaDB"/>
+  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?logo=rabbitmq&logoColor=white" alt="RabbitMQ"/>
+  <img src="https://img.shields.io/badge/Memcached-0066CC?logo=memcached&logoColor=white" alt="Memcached"/>
+  <img src="https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white" alt="Bash"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux"/>
+</p>
+
 A security-focused multi-container deployment of the vProfile Java application using Docker Compose.
 
 The project demonstrates container hardening, network segmentation, secrets management, persistent storage, health monitoring, and automated recovery.
