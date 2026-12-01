@@ -25,6 +25,22 @@ The following diagram illustrates the enterprise Docker infrastructure, includin
 
 See [Detailed Architecture Documentation](docs/architecture.md).
 
+## Screenshots
+
+### Application Dashboard
+<!-- TODO: Add docs/screenshots/01-application-home.png -->
+
+### Application Users
+![Application Users](docs/screenshots/application-users.png)
+
+### Containers Health
+![Containers Health](docs/screenshots/containers-health.png)
+
+### Security Validation
+![Security Validation](docs/screenshots/security-validation.png)
+
+---
+
 ## Security Implementation
 
 ### Container Hardening
